@@ -86,7 +86,7 @@ async function run() {
         }
       }
     }, null, 2));
-    console.log('\nEnjoy querying Fodda! Run `npm run test` to verify your connection.');
+    console.log('\nEnjoy querying Fodda! Open this directory in Cursor or configure it in Claude to start querying.');
   } catch (err) {
     console.error('❌ An error occurred during setup:', err);
   } finally {
