@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fodda-retail": {
+      "type": "sse",
+      "url": "https://mcp.fodda.ai/sse?api_key=YOUR_API_KEY_HERE&user_id=YOUR_EMAIL_HERE&source=fodda-bootstrap"
+    }
+  }
+}
