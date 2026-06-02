@@ -31,7 +31,7 @@ Fodda provides access to **100+ expert-curated knowledge graphs** covering retai
 ### 2. Claude Code
 *   After running `npm run setup`, copy and paste the generated command:
     ```bash
-    claude mcp add fodda-retail "npx fodda-mcp" --env FODDA_API_KEY="your_api_key"
+    claude mcp add fodda "npx -y fodda-mcp" --env FODDA_API_KEY="your_api_key"
     ```
 
 ### 3. Claude Desktop
@@ -39,9 +39,9 @@ Fodda provides access to **100+ expert-curated knowledge graphs** covering retai
     ```json
     {
       "mcpServers": {
-        "fodda-retail": {
+        "fodda": {
           "command": "npx",
-          "args": ["fodda-mcp"],
+          "args": ["-y", "fodda-mcp"],
           "env": {
             "FODDA_API_KEY": "YOUR_API_KEY_HERE"
           }
@@ -71,15 +71,15 @@ Fodda excels at returning structured, cited facts rather than general LLM halluc
 
 Once connected, your agent can call these native MCP tools:
 
-1.  **`search_graph`** - Search Fodda's knowledge graphs.
-2.  **`get_neighbors`** - Retrieve neighboring nodes in a graph.
-3.  **`get_evidence`** - Find citations and raw evidence chains for an insight.
-4.  **`psfk_overview`** - Generate macro overviews of a specific trend vertical.
-5.  **`psfk_insights`** - Query AI-synthesized trend analyses.
+1.  **`list_graphs`** - Discover available knowledge graphs and metadata.
+2.  **`search_graph`** - Hybrid keyword + semantic search across curated graphs.
+3.  **`get_neighbors`** - Traverse graph relationships from seed nodes.
+4.  **`get_evidence`** - Retrieve source articles, citations, and provenance.
+5.  **`brand_tracker`** - Compile a Brand Intelligence Profile across all graphs.
+6.  **`deep_research_topic`** - Launch an autonomous research session combining graphs with live web search.
+7.  **`consult_analyst`** - Engage a Synthetic Analyst persona for expert synthesis.
 
 ---
 
-## 💳 Autonomous Billing (Pay-Per-Query)
-Fodda natively supports autonomous agent billing. Developers can leverage:
-*   **Stripe SPTs:** Self-serve subscription/consumption tokens.
-*   **Lava.so AI Wallets:** Fund your agent's query wallet at [app.fodda.ai](https://app.fodda.ai) for usage-based micro-billing.
+## 💳 Getting Started
+Sign up at [app.fodda.ai](https://app.fodda.ai) for a free API key (100 queries/month on the Base tier). Pro and Enterprise plans available for teams.
